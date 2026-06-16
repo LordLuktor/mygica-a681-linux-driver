@@ -8,6 +8,8 @@ Tested and confirmed working on a **Raspberry Pi 5, kernel 6.18 (ARM64)**,
 feeding [Tvheadend](https://tvheadend.org/) + [Kodi](https://kodi.tv/) for live
 over-the-air TV. It locks 8VSB ATSC muxes and delivers a clean MPEG-TS.
 
+**Full write-up:** [Writing a Linux Driver From Scratch to Watch Free TV on a Raspberry Pi](https://scottsteinmetz.biz/blog/mygica-a681-linux-driver)
+
 > **Why this exists:** MyGica/Geniatech ship the demodulator + tuner drivers for
 > this stick only as **x86-64 binary blobs** (`.a` archives) — no source, and
 > useless on ARM. Mainline Linux has **no driver** for the chipset inside. So on
